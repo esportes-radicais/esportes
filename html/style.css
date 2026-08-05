@@ -8,8 +8,8 @@ img{    display:block;    width:100%;}
 :root{
     --bg:#121214;
     --card:#1A1A1C;
-    --gold:#B88A3C;
-    --gold-light:#D9A857;
+    --gold:#c53838;
+    --gold-light:#d42828;
     --white:#ffffff;
     --text:#d8d8d8;
 }
