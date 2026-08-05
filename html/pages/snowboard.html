@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SNOWBOARD</title>
+
+    <!-- Fontes Google: Montserrat e Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="/styles/snowboard.css">
+</head>
+
+<body>
+
+    <header class="app-header">
+        <div class="brand-logo">
+            <a href="#"><i class="fa-solid fa-snowflake"></i> ESPORTES<span>RADICAIS</span></a>
+        </div>
+
+    </header>
+
+    <main class="hero-wrapper">
+        <div class="hero-card-frost">
+            <span class="category-tag">ESPORTE DE INVERNO</span>
+            <h1>SNOWBOARD</h1>
+            <p> montanhas congeladas, manobras no ar e adrenalina do carving na neve.</p>
+
+            <div class="buttons-grid">
+                <button id="btnAbrirSobre" class="btn-frost">
+                    <i class="fa-solid fa-person-snowboarding"></i> O ESPORTE
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-frost">
+                    <i class="fa-solid fa-toolbox"></i> EQUIPAMENTOS
+                </button>
+                <button id="btnAbrirLocais" class="btn-frost">
+                    <i class="fa-solid fa-person-skiing-nordic"></i> ESTILOS & MANOBRAS
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1: O Esporte -->
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-card">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>VISÃO GERAL DO SNOWBOARD</h2>
+                <div class="ice-divider"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/SNOWBOARD1.jpg" alt="Praticante de Snowboard na neve">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CONCEITO</label>
+                        <p>O Snowboard é um esporte radical praticado sobre uma prancha única fixada aos pés do atleta, deslizando em encostas cobertas de neve enquanto combina equilíbrio, velocidade e controle de borda.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>HISTÓRIA</label>
+                        <p>Criado nos Estados Unidos nas décadas de 1960 e 1970 — inspirado no surfe e no skate —, evoluiu de uma brincadeira informal para uma modalidade olímpica de inverno aclamada no mundo todo.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Equipamentos -->
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-card">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>EQUIPAMENTOS ESSENCIAIS</h2>
+                <div class="ice-divider"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1565992441121-4367c2967103?auto=format&fit=crop&w=600&q=80" alt="Prancha e Equipamentos de Snowboard">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>PRANCHA E FIXAÇÕES</label>
+                        <p>Pranchas com núcleo de madeira e fibra de vidro projetadas para flexibilidade e estabilidade. As fixações (bindings) prendem as botas com firmeza garantindo a transferência de peso.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>PROTEÇÃO E VESTUÁRIO</label>
+                        <p>Botas impermeáveis específicas, capacete, óculos de neve (goggles) com proteção UV e roupas térmicas impermeáveis em camadas para suportar temperaturas extremas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Estilos e Manobras -->
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-card">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ESTILOS E TÉCNICAS</h2>
+                <div class="ice-divider"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1522056615691-da7b8106c665?auto=format&fit=crop&w=600&q=80" alt="Manobra de Snowboard no ar">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>FREESTYLE & HALFPIPE</label>
+                        <p>Focado em saltos, rotações no ar e deslizes em corrimãos nos snowparks, utilizando rampas e estruturas especiais para manobras acrobáticas.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>FREERIDE & CARVING</label>
+                        <p>Consiste em descer montanhas com neve virgem (powder), fora das pistas demarcadas, realizando curvas acentuadas e aproveitando o terreno natural.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script/snowboard.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,280 @@
+/* ==========================================
+   PALETA FROST / ICE MOUNTAIN
+   ========================================== */
+:root {
+    --bg-dark: #0b131e;
+    --card-bg: rgba(16, 26, 41, 0.75);
+    --modal-bg: #0f1926;
+    --ice-cyan: #38ef7d; /* toque de destaque gélido/vibrante */
+    --ice-blue: #00d2ff;
+    --ice-accent: #80d0c7;
+    --text-primary: #f0f6fc;
+    --text-secondary: #90a4ae;
+    --font-heading: 'Montserrat', sans-serif;
+    --font-body: 'Inter', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    background-image: 
+        radial-gradient(circle at 10% 15%, rgba(0, 210, 255, 0.12) 0%, transparent 45%),
+        radial-gradient(circle at 90% 85%, rgba(128, 208, 199, 0.12) 0%, transparent 45%);
+    color: var(--text-primary);
+    font-family: var(--font-body);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(11, 19, 30, 0.6);
+    backdrop-filter: blur(12px);
+}
+
+.brand-logo a {
+    font-family: var(--font-heading);
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1.5px;
+}
+
+.brand-logo i {
+    color: var(--ice-blue);
+    margin-right: 6px;
+}
+
+.brand-logo span {
+    color: var(--ice-blue);
+}
+
+.status-badge {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--ice-accent);
+    background: rgba(128, 208, 199, 0.1);
+    border: 1px solid rgba(128, 208, 199, 0.3);
+    padding: 6px 14px;
+    border-radius: 30px;
+}
+
+/* HERO SECTION */
+.hero-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 5rem 1.5rem;
+}
+
+.hero-card-frost {
+    background: var(--card-bg);
+    border: 1px solid rgba(0, 210, 255, 0.2);
+    border-radius: 24px;
+    padding: 3.5rem 2.5rem;
+    max-width: 780px;
+    text-align: center;
+    backdrop-filter: blur(16px);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.4);
+}
+
+.category-tag {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    color: var(--ice-blue);
+    background: rgba(0, 210, 255, 0.1);
+    padding: 6px 16px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.hero-card-frost h1 {
+    font-family: var(--font-heading);
+    font-size: 3.5rem;
+    font-weight: 900;
+    color: #fff;
+    margin: 1.2rem 0 0.8rem 0;
+    letter-spacing: -1px;
+}
+
+.hero-card-frost p {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+}
+
+/* BOTÕES ESTILO FROST */
+.buttons-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.btn-frost {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.02));
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    padding: 1rem 1.8rem;
+    border-radius: 14px;
+    font-size: 0.85rem;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-frost:hover {
+    background: var(--ice-blue);
+    color: #0b131e;
+    border-color: var(--ice-blue);
+    box-shadow: 0 0 25px rgba(0, 210, 255, 0.4);
+    transform: translateY(-3px);
+}
+
+/* MODAIS REFORMULADOS */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(7, 12, 20, 0.85);
+    backdrop-filter: blur(10px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-card {
+    background: var(--modal-bg);
+    border: 1px solid rgba(0, 210, 255, 0.3);
+    border-radius: 20px;
+    width: 90%;
+    max-width: 720px;
+    padding: 2.2rem;
+    position: relative;
+    box-shadow: 0 25px 60px rgba(0, 0, 0, 0.6);
+    animation: modalIn 0.3s ease-out;
+}
+
+@keyframes modalIn {
+    from {
+        opacity: 0;
+        transform: scale(0.95) translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+    }
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    color: var(--text-secondary);
+    font-size: 1.1rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-fechar:hover {
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+.modal-header h2 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0.5px;
+}
+
+.ice-divider {
+    height: 3px;
+    width: 60px;
+    background: linear-gradient(90deg, var(--ice-blue), var(--ice-accent));
+    border-radius: 2px;
+    margin: 0.8rem 0 1.5rem 0;
+}
+
+.modal-body {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 1.8rem;
+}
+
+@media (max-width: 650px) {
+    .modal-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.img-container {
+    height: 200px;
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: flex-col;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.info-block label {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--ice-blue);
+    display: block;
+    margin-bottom: 6px;
+}
+
+.info-block p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-primary);
+}
