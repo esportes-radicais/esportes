@@ -4,137 +4,122 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SURFE PAGE</title>
+    <title>ASA-DELTA | SkyX</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="/styles/surfe.css">
+    <link rel="stylesheet" href="/styles/asadelta.css">
 </head>
 
 <body>
 
-
     <header>
         <div class="logo">
-            <a href="index.html">ESPORTES RADICAIS</a>
+            <a href="#"><i class="fa-solid fa-paper-plane"></i> ESPORTES RADICAI<span>S</span></a>
         </div>
+        <div class="tag-status">VOO LIVRE v2.0</div>
     </header>
 
-    <section class="banner">
-        <div class="banner-conteudo">
-            <h1>SURFE</h1>
-            <div class="linha-dourada-losango"></div>
+    <main class="hero-section">
+        <div class="hero-card">
+            <span class="badge">ESPORTE DE AVENTURA</span>
+            <h1>ASA-DELTA</h1>
+            <p>Domine o céu, navegue em térmicas e experimente a liberdade do voo humano de alta performance.</p>
+
+            <div class="grid-botoes">
+                <button id="btnAbrirSobre" class="btn-cyber">
+                    <i class="fa-solid fa-plane-flight"></i> O VOO
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-cyber">
+                    <i class="fa-solid fa-shield-cat"></i> SEGURANÇA
+                </button>
+                <button id="btnAbrirLocais" class="btn-cyber">
+                    <i class="fa-solid fa-bolt"></i> MANOBRAS
+                </button>
+            </div>
         </div>
-    </section>
+    </main>
 
-    <!-- BOTOES DE ACAO (Atualizados com 3 botoes) -->
-    <section class="acoes-container">
-        <button id="btnAbrirSobre" class="btn-adicionar">
-            <i class="fa-solid fa-circle-info"></i> VER SOBRE
-        </button>
-        <button id="btnAbrirEquipamentos" class="btn-adicionar">
-            <i class="fa-solid fa-water"></i> SEGURANÇA
-        </button>
-        <button id="btnAbrirLocais" class="btn-adicionar">
-            <i class="fa-solid fa-location-dot"></i> MANOBRAS
-        </button>
-    </section>
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
 
-    <!-- MODAL 1: SOBRE O SURFE (Original) -->
-    <div class="modal" id="modalSurfe">
-        <div class="modal-content">
-            <button id="fecharModalSurfe" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+            <div class="modal-header">
+                <h2>VISÃO GERAL DO VOO</h2>
+                <div class="linha-neon"></div>
+            </div>
 
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">IMAGEM DO SURFE</label>
-                    <div class="preview-box">
-                        <img src="/img/Vantagens-do-surf-para-o-corpo-Conteudo-blog-JHSF-Surfe-Os-beneficios-do-esporte-alem-do-que-os-olhos-podem-ver-edited-2-scaled.jpg" alt="Preview do Surfe">
-                    </div>
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/ASADELTA.jpg" alt="Asa-Delta">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>INFORMAÇÕES:</strong> O surfe é um esporte radical praticado no mar em que o atleta se equilibra em pé sobre uma prancha para deslizar e executar manobras nas ondas. Com raízes milenares na Polinésia e no Pacífico, o esporte cresceu no Havaí, tornou-se global e hoje integra o programa dos Jogos Olímpicos.</p>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CONCEITO</label>
+                        <p>A Asa-Delta é um esporte de voo livre onde o piloto vai suspenso por uma selete presa à estrutura da asa. O controle de direção é feito inteiramente deslocando o centro de gravidade do corpo.</p>
                     </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>DATA DA CRIAÇÃO:</strong> HÁ 2.000 A 3.000 ANOS</p>
+                    <div class="info-block">
+                        <label>HISTÓRIA</label>
+                        <p>Popularizada nas décadas de 60 e 70, evoluiu de protótipos simples para asas ultra-tecnológicas capazes de percorrer centenas de quilômetros.</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 2: EQUIPAMENTOS (Novo) -->
-    <div class="modal" id="modalEquipamentos">
-        <div class="modal-content">
-            <button id="fecharModalEquipamentos" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
 
-            <div class="linha-dourada-losango"></div>
+            <div class="modal-header">
+                <h2>EQUIPAMENTOS DE ALTA PERFORMANCE</h2>
+                <div class="linha-neon"></div>
+            </div>
 
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">EQUIPAMENTOS ESSENCIAIS</label>
-                    <div class="preview-box">
-                        <img src="/img/images.jpg" alt="Equipamentos de Surfe">
-                    </div>
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/EQUIPAMENTOS.jpg" alt="Equipamentos Asa-Delta">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>PRANCHA:</strong> Elemento principal. Varia entre Longboards (estabilidade) e Shortboards (manobras ágeis).</p>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>ESTRUTURA DA ASA</label>
+                        <p>Tubos leves de duralumínio ou fibra de carbono cobertos por tecido sintético de Dacron com alta durabilidade mecânica.</p>
                     </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>LEASH (Cordinha):</strong> Prende o tornozelo do surfista à prancha, garantindo segurança ao cair.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>PARAFINA & ROUPA DE NEOPRENE:</strong> A parafina evita o deslizamento dos pés, enquanto o neoprene protege do frio e do atrito.</p>
+                    <div class="info-block">
+                        <label>SELETE E RECURSOS</label>
+                        <p>Casulo aerodinâmico onde o piloto se deita. Conta com paraquedas de emergência de acionamento manual e variômetro para medir subida/descida.</p>
                     </div>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 3: LOCAIS FAMOSOS (Novo) -->
-    <div class="modal" id="modalLocais">
-        <div class="modal-content">
-            <button id="fecharModalLocais" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
 
-            <div class="linha-dourada-losango"></div>
+            <div class="modal-header">
+                <h2>TÉCNICAS E AERODINÂMICA</h2>
+                <div class="linha-neon"></div>
+            </div>
 
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">MANOBRAS MAIS FAMOSAS</label>
-                    <div class="preview-box">
-                        <img src="/img/imagessUrf.jpg" alt="Picos de Surfe Famosos">
-                    </div>
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/184361-afinal-como-funcionam-os-voos-de-asa-delta.jpg" alt="Manobra">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>Tubo: O atleta entra na "cozinha" da onda, ficando encoberto pela cortina d'água antes de sair na orla da espuma. É considerado o ápice da perfeição e do estilo no surfe.
-                            <p></p>
-                            Aéreo: O surfista usa a força da crista para lançar a prancha inteira para o alto, voando acima do nível do mar e aterrissando de volta na parede da onda.
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>VOO TÉRMICO</label>
+                        <p>Girar dentro de colunas de ar quente subindo para ganhar centenas de metros de altitude e prolongar o tempo no ar.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>VOO DE DUNA (LIFT)</label>
+                        <p>Aproveita a sustentação criada quando o vento colide de frente com montanhas ou falésias praianas.</p>
+                    </div>
                 </div>
             </div>
         </div>
