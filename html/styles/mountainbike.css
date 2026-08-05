@@ -1,0 +1,268 @@
+/* ==========================================
+   PALETA FOREST TRAIL / SURVIVAL (VERDE & TERRACOTA)
+   ========================================== */
+:root {
+    --bg-dark: #0f1712;
+    --card-bg: rgba(22, 34, 27, 0.85);
+    --modal-bg: #142018;
+    --terracotta: #e05638;
+    --terracotta-hover: #ff6f4d;
+    --forest-green: #2a4735;
+    --text-light: #e8ede9;
+    --text-muted: #94a398;
+    --font-heading: 'Sora', sans-serif;
+    --font-body: 'Rubik', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    /* Efeito de luz ambiente em tons de floresta e terra */
+    background-image: 
+        radial-gradient(circle at 80% 10%, rgba(42, 71, 53, 0.35) 0%, transparent 40%),
+        radial-gradient(circle at 15% 85%, rgba(224, 86, 56, 0.15) 0%, transparent 40%);
+    color: var(--text-light);
+    font-family: var(--font-body);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.trail-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.5rem 3rem;
+    background: rgba(15, 23, 18, 0.8);
+    border-bottom: 1px solid rgba(148, 163, 152, 0.15);
+    backdrop-filter: blur(8px);
+}
+
+.brand-logo a {
+    font-family: var(--font-heading);
+    color: #fff;
+    font-size: 1.3rem;
+    font-weight: 800;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.brand-logo i {
+    color: var(--terracotta);
+    margin-right: 8px;
+}
+
+.brand-logo span {
+    color: var(--terracotta);
+}
+
+.tag-status {
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: var(--text-light);
+    background: var(--forest-green);
+    padding: 6px 14px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* HERO SECTION */
+.hero-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4.5rem 1.5rem;
+}
+
+.hero-card-trail {
+    background: var(--card-bg);
+    border: 1px solid rgba(42, 71, 53, 0.6);
+    border-left: 6px solid var(--terracotta);
+    border-radius: 12px;
+    padding: 3.5rem 2.5rem;
+    max-width: 760px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+}
+
+.badge-terracotta {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: var(--terracotta);
+    background: rgba(224, 86, 56, 0.12);
+    padding: 6px 14px;
+    border-radius: 6px;
+    display: inline-block;
+}
+
+.hero-card-trail h1 {
+    font-family: var(--font-heading);
+    font-size: 3.4rem;
+    font-weight: 800;
+    color: #fff;
+    margin: 1rem 0 0.8rem 0;
+    letter-spacing: -0.5px;
+}
+
+.hero-card-trail p {
+    font-size: 1.1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 2.5rem;
+}
+
+/* BOTÕES TRAIL */
+.buttons-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.btn-trail {
+    background: var(--forest-green);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    color: #fff;
+    font-family: var(--font-heading);
+    font-weight: 700;
+    padding: 0.9rem 1.6rem;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-trail:hover {
+    background: var(--terracotta);
+    color: #fff;
+    box-shadow: 0 8px 20px rgba(224, 86, 56, 0.35);
+    transform: translateY(-2px);
+}
+
+/* MODAIS REFORMULADOS */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 16, 12, 0.88);
+    backdrop-filter: blur(6px);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-box-trail {
+    background: var(--modal-bg);
+    border: 1px solid rgba(42, 71, 53, 0.8);
+    border-radius: 14px;
+    width: 90%;
+    max-width: 700px;
+    padding: 2.2rem;
+    position: relative;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6);
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 1.2rem;
+    right: 1.2rem;
+    background: rgba(255, 255, 255, 0.05);
+    border: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 6px;
+    color: var(--text-muted);
+    font-size: 1.2rem;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.btn-fechar:hover {
+    background: var(--terracotta);
+    color: #fff;
+}
+
+.modal-header h2 {
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+}
+
+.trail-line {
+    height: 3px;
+    width: 50px;
+    background: var(--terracotta);
+    border-radius: 2px;
+    margin: 0.8rem 0 1.5rem 0;
+}
+
+.modal-body {
+    display: grid;
+    grid-template-columns: 230px 1fr;
+    gap: 1.6rem;
+}
+
+@media (max-width: 650px) {
+    .modal-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.img-container {
+    height: 180px;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.info-block label {
+    font-family: var(--font-heading);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--terracotta);
+    display: block;
+    margin-bottom: 4px;
+}
+
+.info-block p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-light);
+}

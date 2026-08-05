@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOUNTAIN BIKE | Off-Road Trail</title>
+
+    <!-- Fontes Google: Sora (Títulos) e Rubik (Texto e botões) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Seu arquivo CSS -->
+    <link rel="stylesheet" href="/styles/mountainbike.css">
+</head>
+
+<body>
+
+    <header class="trail-header">
+        <div class="brand-logo">
+            <a href="#"><i class="fa-solid fa-person-biking"></i> ESPORTES<span>RADICAIS</span></a>
+        </div>
+    </header>
+
+    <main class="hero-wrapper">
+        <div class="hero-card-trail">
+            <h1>MOUNTAIN BIKE</h1>
+            <p>Conquiste montanhas, enfrente trilhas fechadas e sinta a adrenalina ao superar terrenos acidentados na natureza.</p>
+
+            <div class="buttons-grid">
+                <button id="btnAbrirSobre" class="btn-trail">
+                    <i class="fa-solid fa-mountain"></i> O ESPORTE
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-trail">
+                    <i class="fa-solid fa-bicycle"></i> A BIKE & GEAR
+                </button>
+                <button id="btnAbrirLocais" class="btn-trail">
+                    <i class="fa-solid fa-route"></i> MODALIDADES
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1: O Esporte -->
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-box-trail">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>O UNIVERSO DO MOUNTAIN BIKE</h2>
+                <div class="trail-line"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/mountainbike.webp" alt="Ciclista de Mountain Bike na Trilha">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CONCEITO</label>
+                        <p>O Mountain Bike (MTB) é uma modalidade de ciclismo praticada em estradas de terra, trilhas na mata e terrenos acidentados, exigindo resistência física, controle técnico e leitura rápida de terreno.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>EVOLUÇÃO</label>
+                        <p>Surgiu na Califórnia na década de 1970, quando ciclistas adaptaram bicicletas comuns para descer montanhas. Hoje conta com tecnologias avançadas de amortecimento e freios hidráulicos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: A Bike e Equipamentos -->
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-box-trail">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ANATOMIA DA BIKE & SEGURANÇA</h2>
+                <div class="trail-line"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&w=600&q=80" alt="Detalhe do freio e suspensão da Bike">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>SUSPENSÃO E FREIOS</label>
+                        <p>Bicicletas com suspensão dianteira (Hardtail) ou total (Full Suspension) para absorção de impactos, aliadas a freios a disco hidráulicos para máxima precisão na frenagem.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>PROTEÇÃO ESSENCIAL</label>
+                        <p>Capacete aberto ou fechado (Full-face), luvas reforçadas, óculos para proteção contra lama/galhos e joelheiras para quedas em terrenos pedregosos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Modalidades -->
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-box-trail">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>MODALIDADES DE TRILHA</h2>
+                <div class="trail-line"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?auto=format&fit=crop&w=600&q=80" alt="Ciclista saltando em downhill">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CROSS-COUNTRY (XC)</label>
+                        <p>Focado em resistência física, circuitos longos misturando subidas íngremes e descidas técnicas em alta velocidade.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>DOWNHILL (DH) & ENDURO</label>
+                        <p>Modalidades extremas voltadas a descidas íngremes e velozes na montanha, repletas de saltos, pedras e raízes expostas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seu arquivo JS no final do documento -->
+    <script src="/script/mountainbike.js"></script>
+</body>
+
+</html>
