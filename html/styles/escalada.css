@@ -1,0 +1,304 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-dark: #0f1115;
+  --accent-orange: #ff5e36;
+  --accent-green: #00e676;
+  --text-main: #f0f2f5;
+  --text-dim: #9da6b0;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  min-height: 100vh;
+  /* Fundo com iluminação dinâmica */
+  background-image: radial-gradient(circle at 50% 20%, rgba(255, 94, 54, 0.15) 0%, transparent 50%);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  font-size: 0.85rem;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--accent-orange);
+}
+
+/* HERO */
+.hero {
+  height: 320px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.badge {
+  background: rgba(255, 94, 54, 0.2);
+  color: var(--accent-orange);
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: 900;
+  letter-spacing: 8px;
+  margin: 10px 0;
+}
+
+.hero p {
+  color: var(--text-dim);
+  font-size: 0.95rem;
+}
+
+/* CARDS ASIMÉTRICOS (BENTO GRID) */
+.container {
+  max-width: 1100px;
+  margin: 0 auto 60px auto;
+  padding: 0 20px;
+}
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  grid-template-rows: 200px 200px;
+  gap: 20px;
+}
+
+.card {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: transform 0.4s cubic-bezier(0.165, 0.84, 0.44, 1), border-color 0.4s;
+}
+
+.card-large {
+  grid-row: span 2;
+}
+
+.card-bg {
+  position: absolute;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background-size: cover;
+  background-position: center;
+  transition: transform 0.5s ease;
+  filter: brightness(0.6);
+}
+
+.card:hover .card-bg {
+  transform: scale(1.08);
+  filter: brightness(0.8);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--accent-orange);
+}
+
+.card-info {
+  position: absolute;
+  bottom: 0;
+  padding: 25px;
+  z-index: 2;
+  background: linear-gradient(0deg, rgba(0,0,0,0.8) 0%, transparent 100%);
+  width: 100%;
+}
+
+.card-tag {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  color: var(--accent-orange);
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.card h3 {
+  font-size: 1.3rem;
+  margin-top: 5px;
+}
+
+/* ===================================
+   ESTILOS DE MODAIS DIFERENTES
+   =================================== */
+
+.modal-overlay {
+  position: fixed;
+  top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0, 0, 0, 0.8);
+  backdrop-filter: blur(8px);
+  z-index: 100;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+  display: flex;
+}
+
+.modal-overlay.active {
+  opacity: 1;
+  pointer-events: all;
+}
+
+.modal-close {
+  position: absolute;
+  top: 20px; right: 20px;
+  background: none; border: none;
+  color: var(--text-dim);
+  font-size: 2rem; cursor: pointer;
+}
+
+/* MODAL 1: PAINEL LATERAL */
+.modal-side-left {
+  justify-content: flex-start;
+}
+
+.modal-side-left .modal-content {
+  background: #15181e;
+  width: 100%;
+  max-width: 450px;
+  height: 100%;
+  padding: 50px 30px;
+  transform: translateX(-100%);
+  transition: transform 0.4s ease;
+  border-right: 2px solid var(--accent-orange);
+}
+
+.modal-side-left.active .modal-content {
+  transform: translateX(0);
+}
+
+.modal-badge {
+  color: var(--accent-orange);
+  font-size: 0.8rem;
+  font-weight: 800;
+}
+
+.modal-side-left h2 {
+  font-size: 2rem;
+  margin: 10px 0 20px 0;
+}
+
+.modal-list {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.modal-list li {
+  margin-bottom: 15px;
+  color: var(--text-dim);
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+/* MODAL 2: ESTILO TECH NEON (ZOOM IN) */
+.modal-zoom-tech {
+  align-items: center;
+  justify-content: center;
+}
+
+.modal-zoom-tech .modal-content {
+  background: #0b0d10;
+  border: 1px solid var(--accent-green);
+  box-shadow: 0 0 30px rgba(0, 230, 118, 0.2);
+  padding: 40px;
+  border-radius: 24px;
+  max-width: 550px;
+  width: 90%;
+  transform: scale(0.7);
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.modal-zoom-tech.active .modal-content {
+  transform: scale(1);
+}
+
+.modal-zoom-tech h2 {
+  color: var(--accent-green);
+  font-size: 1.4rem;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.tech-item {
+  background: rgba(0, 230, 118, 0.05);
+  border: 1px solid rgba(0, 230, 118, 0.2);
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #fff;
+  text-align: center;
+}
+
+/* MODAL 3: TOP DROP DOWN */
+.modal-top-drop {
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 50px;
+}
+
+.modal-top-drop .modal-content {
+  background: #181b20;
+  border-top: 5px solid var(--accent-orange);
+  padding: 40px;
+  border-radius: 12px;
+  max-width: 600px;
+  width: 90%;
+  transform: translateY(-100px);
+  transition: transform 0.4s ease;
+}
+
+.modal-top-drop.active .modal-content {
+  transform: translateY(0);
+}
+
+.modal-top-drop h2 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+}
+
+.modal-top-drop p {
+  color: var(--text-dim);
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .bento-grid {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto;
+  }
+  .card-large {
+    grid-row: auto;
+    height: 220px;
+  }
+  .card-wide, .card-slim {
+    height: 180px;
+  }
+  .hero h1 { font-size: 2.2rem; }
+}
