@@ -3,10 +3,8 @@
    ========================================== */
 :root {
     --bg-dark: #000000;
-    --bg-card: #141618;
-    --border-color: #26292d;
-    --text-white: #26ff00;
-    --text-muted: #909d8e;
+    --bg-card: #f48af8;
+    --text-white: #f700ff;
     --font-heading: 'Cinzel', serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -39,7 +37,7 @@ header {
 
 .logo a {
     font-family: var(--font-heading);
-    color: rgb(60, 255, 0);
+    color: #f700ff;
     font-size: 1.25rem;
     letter-spacing: 2px;
     text-decoration: none;
@@ -62,7 +60,7 @@ nav a {
 }
 
 nav a:hover, nav a.ativo {
-    color: rgb(60, 255, 0);
+    color:#f700ff;
     position: relative;
 }
 
@@ -98,7 +96,7 @@ nav a.ativo::after {
 /* Divisor Dourado com Losango */
 .linha-dourada-losango {
     height: 1px;
-    background: rgb(60, 255, 0);
+    background: #f700ff;
     opacity: 0.5;
     position: relative;
     margin: 1.2rem auto;
@@ -114,7 +112,7 @@ nav a.ativo::after {
     transform: translate(-50%, -50%) rotate(45deg);
     width: 5px;
     height: 5px;
-    background-color:rgb(60, 255, 0);
+    background-color:#f700ff;
 }
 
 .banner-conteudo p {
@@ -131,14 +129,14 @@ nav a.ativo::after {
     max-width: 1300px;
     margin: 1rem auto 1.5rem;
     padding: 0 7rem;
-    display: grid;
+    display: flex;
     justify-content: center; 
     align-items: center;    
     text-align: center;
 }
 
 .btn-adicionar {
-    background-color: rgb(60, 255, 0);
+    background-color: #f700ff;
     color: #0c0d0e;
     border: none;
     padding: 0.8rem 1.8rem;
@@ -153,15 +151,6 @@ nav a.ativo::after {
     transition: all 0.3s ease;
 }
 
-.btn-adicionar:hover {
-    background-color: rgb(255, 255, 255);
-    transform: translateY(-2px);
-    box-shadow: 0 4px 12px rgba(212, 175, 55, 0.25);
-}
-
-/* ==========================================
-   GRID E CARDS DE OBRAS
-   ========================================== */
 main {
     max-width: 1300px;
     margin: 0 auto 4rem;
@@ -208,7 +197,7 @@ main {
 
 .modal-content {
     background-color: #111214;
-    border: 1px solid rgb(60, 255, 0);
+    border: 1px solid #f700ff;
     border-radius: 8px;
     width: 90%;
     max-width: 850px;
@@ -255,7 +244,7 @@ main {
 .label-titulo {
     font-size: 0.75rem;
     letter-spacing: 1.5px;
-    color: rgb(60, 255, 0);
+    color: #f700ff;
     display: block;
     margin-bottom: 0.8rem;
     font-weight: 600;
@@ -295,8 +284,8 @@ main {
 }
 
 .btn-outline:hover {
-    border-color: rgb(60, 255, 0) ;
-    color: rgb(60, 255, 0);
+    border-color: #f700ff ;
+    color: #f700ff;
 }
 
 .instrucoes-file {
@@ -336,9 +325,7 @@ main {
     font-family: var(--font-body);
 }
 
-.campo-grupo input:focus {
-    border-color:rgb(60, 255, 0);
-}
+
 
 .modal-select {
     width: 100%;
