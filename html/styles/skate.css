@@ -1,0 +1,247 @@
+/* ==========================================
+   PALETA STREET UNDERGROUND (AMARELO & GRAFITE)
+   ========================================== */
+:root {
+    --bg-dark: #121214;
+    --card-bg: #1a1a1e;
+    --modal-bg: #161619;
+    --street-yellow: #ffee00;
+    --street-orange: #ff5500;
+    --text-main: #f5f5f7;
+    --text-muted: #a1a1aa;
+    --font-heading: 'Teko', sans-serif;
+    --font-body: 'Open Sans', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    /* Padrão sutil de textura tipo asfalto/grade */
+    background-image: radial-gradient(rgba(255, 238, 0, 0.05) 1px, transparent 0);
+    background-size: 24px 24px;
+    color: var(--text-main);
+    font-family: var(--font-body);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.street-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 2.5rem;
+    background: #18181b;
+    border-bottom: 2px solid var(--street-yellow);
+}
+
+.brand-logo a {
+    font-family: var(--font-heading);
+    color: #fff;
+    font-size: 1.8rem;
+    text-transform: uppercase;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.brand-logo i {
+    color: var(--street-yellow);
+    margin-right: 6px;
+}
+
+.brand-logo span {
+    color: var(--street-yellow);
+}
+
+.tag-street {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    color: var(--street-yellow);
+    letter-spacing: 1.5px;
+    border: 1px dashed var(--street-yellow);
+    padding: 2px 10px;
+}
+
+/* HERO SECTION */
+.hero-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 4.5rem 1.5rem;
+}
+
+.hero-card-street {
+    background: var(--card-bg);
+    border: 2px solid #27272a;
+    border-top: 5px solid var(--street-yellow);
+    border-radius: 4px; /* Cantos secos/retos estilo industrial */
+    padding: 3.5rem 2.5rem;
+    max-width: 750px;
+    text-align: center;
+    box-shadow: 10px 10px 0px rgba(0, 0, 0, 0.5);
+}
+
+.badge-yellow {
+    font-family: var(--font-heading);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    color: #000;
+    background: var(--street-yellow);
+    padding: 2px 12px;
+    font-weight: bold;
+    display: inline-block;
+}
+
+.hero-card-street h1 {
+    font-family: var(--font-heading);
+    font-size: 4.5rem;
+    font-weight: 700;
+    color: #fff;
+    line-height: 0.95;
+    margin: 1rem 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.hero-card-street p {
+    font-size: 1.05rem;
+    color: var(--text-muted);
+    margin-bottom: 2.5rem;
+}
+
+/* BOTÕES STREET */
+.buttons-grid {
+    display: flex;
+    justify-content: center;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+}
+
+.btn-street {
+    background: #27272a;
+    border: 1px solid var(--street-yellow);
+    color: #fff;
+    font-family: var(--font-heading);
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    padding: 0.6rem 1.6rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-street:hover {
+    background: var(--street-yellow);
+    color: #000;
+    box-shadow: 4px 4px 0px #fff;
+    transform: translate(-2px, -2px);
+}
+
+/* MODAIS URBANOS */
+.modal-overlay {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(10, 10, 12, 0.9);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-overlay.ativo {
+    display: flex;
+}
+
+.modal-street {
+    background: var(--modal-bg);
+    border: 2px solid var(--street-yellow);
+    border-radius: 4px;
+    width: 90%;
+    max-width: 720px;
+    padding: 2rem;
+    position: relative;
+    box-shadow: 12px 12px 0px rgba(0, 0, 0, 0.8);
+}
+
+.btn-fechar {
+    position: absolute;
+    top: 1rem;
+    right: 1.2rem;
+    background: transparent;
+    border: none;
+    color: var(--text-muted);
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.btn-fechar:hover {
+    color: var(--street-yellow);
+}
+
+.modal-header h2 {
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+.yellow-stripe {
+    height: 4px;
+    width: 80px;
+    background: var(--street-yellow);
+    margin: 0.5rem 0 1.5rem 0;
+}
+
+.modal-body {
+    display: grid;
+    grid-template-columns: 240px 1fr;
+    gap: 1.5rem;
+}
+
+@media (max-width: 650px) {
+    .modal-body {
+        grid-template-columns: 1fr;
+    }
+}
+
+.img-container {
+    height: 190px;
+    border: 1px solid #3f3f46;
+}
+
+.img-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.info-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.info-block label {
+    font-family: var(--font-heading);
+    font-size: 1.2rem;
+    color: var(--street-yellow);
+    display: block;
+    letter-spacing: 1px;
+}
+
+.info-block p {
+    font-size: 0.95rem;
+    color: var(--text-main);
+    line-height: 1.4;
+}

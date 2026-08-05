@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SKATEBOARD | Concrete Culture</title>
+
+    <!-- Fontes Google: Teko (Títulos marcantes/Urbanos) e Open Sans (Texto) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Teko:wght@600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome (Ícones) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Seu arquivo CSS -->
+    <link rel="stylesheet" href="/styles/skate.css">
+</head>
+
+<body>
+
+    <header class="street-header">
+        <div class="brand-logo">
+            <a href="#"><i class="fa-solid fa-icons"></i> ESPORTES<span>RADICAIS</span></a>
+        </div>
+       
+    </header>
+
+    <main class="hero-container">
+        <div class="hero-card-street">
+            <span class="badge-yellow">CULTURA URBANA</span>
+            <h1>SKATEBOARD</h1>
+            <p>Conquiste o concreto, supere obstáculos e expresse sua identidade nas ruas e pistas da cidade.</p>
+
+            <div class="buttons-grid">
+                <button id="btnAbrirSobre" class="btn-street">
+                    <i class="fa-solid fa-skull"></i> O SKATE
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-street">
+                    <i class="fa-solid fa-wrench"></i> PEÇAS & SETUP
+                </button>
+                <button id="btnAbrirLocais" class="btn-street">
+                    <i class="fa-solid fa-fire"></i> ESTILOS & TRICKS
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal 1: O Skate -->
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-street">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>CULTURA E ORIGEM DO SKATE</h2>
+                <div class="yellow-stripe"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1520045892732-304bc3ac5d8e?auto=format&fit=crop&w=600&q=80" alt="Skatista no asfalto">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>// CONCEITO</label>
+                        <p>O Skateboard é mais que um esporte: é um estilo de vida que envolve deslizar e realizar manobras de equilíbrio e impacto sobre uma prancha com quatro rodas, usando a arquitetura urbana como obstáculo.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>// ORIGEM</label>
+                        <p>Nascido na Califórnia nos anos 1950 por surfistas que queriam "surfar no asfalto" nos dias sem ondas. Evoluiu até se tornar um fenômeno global e modalidade das Olimpíadas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Peças & Setup -->
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-street">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ANATOMIA DO SKATE</h2>
+                <div class="yellow-stripe"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1547447134-cd3f5c716030?auto=format&fit=crop&w=600&q=80" alt="Peças e Shape de Skate">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>// SHAPE E LIXA</label>
+                        <p>O shape é a prancha composta por lâminas de madeira (como Maple canadense) com uma lixa antiderrapante colada no topo para garantir a aderência dos tênis nas manobras.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>// TRUCKS E RODAS</label>
+                        <p>Trucks são os eixos de alumínio/aço para fazer curvas e grinds. As rodas (de poliuretano) e os rolamentos determinam a velocidade e a maciez ao andar no asfalto ou na pista.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Estilos & Tricks -->
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-street">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ESTILOS DE ROLE E MANOBRAS</h2>
+                <div class="yellow-stripe"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1564557287817-3785e38ec1f5?auto=format&fit=crop&w=600&q=80" alt="Skatista saltando em um flip">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>// STREET & PARK</label>
+                        <p>No Street, usam-se corrimãos, escadas e bordas de praças. No Park/Bowl, o foco é andar em pistas de concreto curvas pegando velocidade para saltar nas bordas.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>// MANOBRAS (TRICKS)</label>
+                        <p>Tudo começa com o Ollie (salto sem as mãos). A partir dele surgem os Flips (chutar a prancha no ar para ela girar), Grinds (deslizar os eixos) e Slides (deslizar a madeira).</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Seu arquivo JS (no final do body) -->
+    <script src="/script/skate.js"></script>
+</body>
+
+</html>
