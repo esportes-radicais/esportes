@@ -34,24 +34,23 @@
 
 <!-- NOVA SEÇÃO: AÇÕES DA PÁGINA (BOTÃO ADICIONAR OBRA) -->
 <div class="acoes-container">
-    <button id="btnAbrirAdicionar" class="btn-adicionar">
-        <i class="fa-solid fa-plus"></i>      Manobra mais famosa
+
+    <button class="btn-adicionar">
+        <img src="../photo-1603098091396-98fc15ec5ce3.avif" alt="">
+        <span>Manobra mais famosa</span>
     </button>
-</div>
-<div class="acoes-container">
-    <button id="btnAbrirAdicionar" class="btn-adicionar">
-        <i class="fa-solid fa-plus"></i> Equipamento de segurança
+
+    <button class="btn-adicionar">
+        <img src="../photo-1603098091396-98fc15ec5ce3.avif" alt="">
+        <span>Equipamentos de segurança</span>
     </button>
-</div>
-<div class="acoes-container">
-    <button id="btnAbrirAdicionar" class="btn-adicionar">
-        <i class="fa-solid fa-plus"></i>       onde foi inventado
+
+    <button class="btn-adicionar">
+        <img src="../Esportes.jpg" alt="">
+        <span>Onde foi inventado</span>
     </button>
+
 </div>
-<main>
-    <div id="listaObras" class="grid-obras">
-    </div>
-</main>
 
 <!-- MODAL DE CADASTRO / EDIÇÃO -->
 <div class="modal" id="modalObra">
@@ -61,58 +60,33 @@
             <i class="fa-solid fa-xmark"></i>
         </button>
 
-        <h2 id="tituloModal">ADICIONAR OBRA</h2>
-        <div class="linha-dourada-losango"></div>
+        <h2 id="tituloModal">Equipamentos</h2>
 
         <form id="formObra" class="modal-grid">
             
-            <div class="coluna-imagem">
-                <label class="label-titulo">IMAGEM DA OBRA</label>
-                <div class="preview-box">
-                    <img id="imagemPreview" src="https://via.placeholder.com/300x300/141618/8e949d?text=Sem+Imagem" alt="Preview do esporte">
-                </div>
-                <input type="file" id="imagemInput" accept="image/*" hidden>
-                <button type="button" id="btnAlterarImagem" class="btn-outline">
-                    <i class="fa-solid fa-camera"></i> SELECIONAR IMAGEM
-                </button>
-                <p class="instrucoes-file">Formatos aceitos: JPG, PNG. Máx. 5MB</p>
-            </div>
+           <div class="coluna-imagem">
+    <label class="label-titulo">Imagem dos equipamentos</label>
 
-            <div class="coluna-campos">
-                
-                <div class="campo-grupo">
-                    <label for="selectArtista">ARTISTA *</label>
-                    <div class="custom-select modal-select">
-                        <select id="selectArtista" required>
-                            <option value="">Selecione um artista...</option>
-                            <option value="vincent">Vincent van Gogh</option>
-                            <option value="leonardo">Leonardo da Vinci</option>
-                            <option value="botticelli">Sandro Botticelli</option>
-                        </select>
-                        <i class="fa-solid fa-chevron-down"></i>
-                    </div>
-                </div>
-
-                <div class="campo-grupo">
-                    <label for="nomeObra">NOME DA OBRA *</label>
-                    <input type="text" id="nomeObra" placeholder="Ex: A Noite Estrelada" required>
-                </div>
-
-                <div class="campo-grupo">
-                    <label for="dataObra">DATA *</label>
-                    <input type="text" id="dataObra" placeholder="Ex: 1889" required>
-                    <span class="dica-input">Informe o ano ou período (apenas números ou hífen).</span>
-                </div>
-
-            </div>
-        </form>
-
-        <div class="linha-dourada-losango inferior"></div>
-
-        <div class="botoes-modal">
-            <button type="button" class="btn-cancelar">CANCELAR</button>
-            <button type="submit" form="formObra" class="btn-salvar">SALVAR OBRA</button>
+    <div class="conteudo-lado">
+        <div class="preview-box">
+            <img id="imagemPreview"
+                 src="../profissionais-salto-de-paraquedas.webp"
+                 alt="Preview do esporte">
         </div>
+
+        <div class="campo-grupo">
+            <p>
+                A queda livre em si e as formações em formação livre
+                (chamadas de freefly ou o clássico "tracking" e o
+                "belly-to-earth", onde grupos se unificam no ar) são as
+                figuras mais icônicas. No entanto, o conceito mais famoso
+                de exibição coletiva é o trabalho relativo (formações de
+                bandos ou "de ventre"), onde os atletas se juntam e
+                cativam o público.
+            </p>
+        </div>
+    </div>
+</div>
 
     </div>
 </div>

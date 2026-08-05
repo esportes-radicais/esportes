@@ -106,29 +106,44 @@ nav a.ativo::after {
 
 /*SEÇÃO AÇÕES (BOTÃO ADICIONAR OBRA)*/
 .acoes-container {
-    max-width: 1300px;
-    margin: 4rem auto 1.5rem;
-    padding: 0 3rem;
     display: flex;
-    justify-content: flex-end;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin: 50px auto;
 }
+
 
 .btn-adicionar {
-    background-color:#ffffff;
-    color: #0c0d0e;
-    border:hsl(from color h s l);
-    padding: 7px 7px;
-    border-radius: 6px;
-    font-size: 0.85rem;
-    font-weight: 700;
-    letter-spacing: 10px 10px;
-    cursor: pointer;
+    width: 280px;
+    height: 120px;
+
+    background: white;
+    border: none;
+    border-radius: 15px;
+
     display: flex;
     align-items: center;
-    gap: 0.6rem;
-    transition: all 0.3s ease;
+    gap: 15px;
+
+    padding: 15px;
+
+    cursor: pointer;
+    transition: .3s;
+
+    box-shadow: 0 5px 20px rgba(0,0,0,.25);
 }
 
+.btn-adicionar:hover{
+    transform: translateY(-6px);
+}
+
+.btn-adicionar img{
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 10px;
+}
 .btn-adicionar:hover {
     background-color: var(--gold-hover);
     transform: translateY(-2px);
@@ -410,4 +425,32 @@ main {
 .btn-salvar:hover {
     background-color: var(--gold-hover);
 }
+.conteudo-lado{
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
 
+.preview-box{
+    width: 320px;
+    height: 320px;
+    flex: 0 0 320px;
+}
+
+.preview-box img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+}
+
+.campo-grupo{
+    flex:1;
+    display:flex;
+    align-items:flex-start;
+}
+
+.campo-grupo p{
+    margin:0;
+    line-height:1.8;
+    text-align:justify;
+}
