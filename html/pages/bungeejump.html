@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUNGEE JUMP</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="/styles/bungeejump.css">
+</head>
+
+<body>
+
+    <header class="drop-header">
+        <div class="brand-logo">
+            <a href="#"><i class="fa-solid fa-arrow-down-long"></i> ESPORTES<span>RADICAIS</span></a>
+        </div>
+       
+    </header>
+
+    <main class="hero-wrapper">
+        <div class="hero-card-drop">
+            <h1>BUNGEE JUMP</h1>
+            <p>salte no vazio de pontes ou guindastes e sinta a aceleração pura da gravidade zero em queda livre.</p>
+
+            <div class="buttons-grid">
+                <button id="btnAbrirSobre" class="btn-drop">
+                    <i class="fa-solid fa-person-falling"></i> O SALTO
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-drop">
+                    <i class="fa-solid fa-link"></i> CORDA & ANCORAGEM
+                </button>
+                <button id="btnAbrirLocais" class="btn-drop">
+                    <i class="fa-solid fa-bridge"></i> LOCAIS & PONTES
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-card-drop">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>A SENSAÇÃO DA QUEDA LIVRE</h2>
+                <div class="lime-bar"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/buggy jump.avif" alt="Pessoa saltando de Bungee Jump">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CONCEITO</label>
+                        <p>O Bungee Jump consiste em saltar de uma estrutura elevada (como pontes, torres ou guindastes) amarrado aos tornozelos ou cintura por uma corda elástica de alta resistência que desacelera a queda.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>ORIGEM HISTÓRICA</label>
+                        <p>Inspirado no ritual de passagem da Ilha de Pentecostes (Vanuatu). Na década de 1980, A.J. Hackett popularizou o esporte na Nova Zelândia, transformando-o em febre global.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-card-drop">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ENGENHARIA E SEGURANÇA</h2>
+                <div class="lime-bar"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/imagesBungee.jpg" alt="Equipamento de segurança e mosquetão">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>A CORDA ELÁSTICA</label>
+                        <p>Composta por centenas de fios de látex natural entrelaçados. Ela é calculada com base no peso do saltador para garantir a desaceleração suave e o "rebound" (efeito ioiô).</p>
+                    </div>
+                    <div class="info-block">
+                        <label>SISTEMAS DE DUPLA ANCORAGEM</label>
+                        <p>Uso obrigatório de selete corporal (peitoral/cintura) combinado com amarrações nos tornozelos, mosquetões de aço cirúrgico e checagem dupla antes do salto.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-card-drop">
+            <button class="btn-fechar" aria-label="Fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>PONTOS FAMOSOS E ALTITUDES</h2>
+                <div class="lime-bar"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/img/PONTE.webp" alt="Ponte alta para saltos radicais">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>PONTES E RECORDES</label>
+                        <p>Locais como a Macau Tower (233m na China) e a Bloukrans Bridge (216m na África do Sul) são Mecas do esporte, oferecendo quedas de mais de 5 segundos.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>MODALIDADES DE SALTO</label>
+                        <p>Podem ser feitos de frente (Head-first), de costas (Backwards), em dupla (Tandem) ou com toques controlados na água no ponto mais baixo da queda.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script/bungeejump.js"></script>
+</body>
+
+</html>
