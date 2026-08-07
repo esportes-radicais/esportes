@@ -1,41 +1,35 @@
-const cards = document.querySelectorAll(".card");
+document.addEventListener('DOMContentLoaded', () => {
+    const btnSobre = document.getElementById('btnAbrirSobre');
+    const btnEquipamentos = document.getElementById('btnAbrirEquipamentos');
+    const btnLocais = document.getElementById('btnAbrirLocais');
 
-const modais = document.querySelectorAll(".modal");
+    const modalSurfe = document.getElementById('modalSurfe');
+    const modalEquipamentos = document.getElementById('modalEquipamentos');
+    const modalLocais = document.getElementById('modalLocais');
 
-const fechar = document.querySelectorAll(".fechar");
+    const listaModais = [modalSurfe, modalEquipamentos, modalLocais];
 
-cards.forEach(card=>{
+    function abrirModal(modal) {
+        if (modal) modal.classList.add('ativo');
+    }
 
-    card.addEventListener("click",()=>{
+    function fecharModais() {
+        listaModais.forEach(m => {
+            if (m) m.classList.remove('ativo');
+        });
+    }
 
-        const id = card.dataset.modal;
+    if (btnSobre) btnSobre.addEventListener('click', () => abrirModal(modalSurfe));
+    if (btnEquipamentos) btnEquipamentos.addEventListener('click', () => abrirModal(modalEquipamentos));
+    if (btnLocais) btnLocais.addEventListener('click', () => abrirModal(modalLocais));
 
-        document.getElementById(id).style.display="flex";
-
+    document.querySelectorAll('.btn-fechar').forEach(btn => {
+        btn.addEventListener('click', fecharModais);
     });
 
+    window.addEventListener('click', (event) => {
+        listaModais.forEach(m => {
+            if (event.target === m) fecharModais();
+        });
+    });
 });
-
-fechar.forEach(botao=>{
-
-    botao.addEventListener("click",()=>{
-
-        botao.parentElement.parentElement.style.display="none";
-
-    });
-
-});
-
-window.onclick=(e)=>{
-
-    modais.forEach(modal=>{
-
-        if(e.target===modal){
-
-            modal.style.display="none";
-
-        }
-
-    });
-
-}
