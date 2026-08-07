@@ -4,147 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SURFE PAGE</title>
+    <title>RAPEL</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="/styles/rapel.css">
 </head>
 
 <body>
+
     <header>
         <div class="logo">
-            <a href="index.html">ESPORTES RADICAIS</a>
+            <a href="#"><i class="fa-solid fa-anchor"></i> ESPORTES<span>RADICAIS</span></a>
         </div>
     </header>
 
-    <section class="banner">
-        <div class="banner-conteudo">
+    <main class="hero-container">
+        <div class="content-card">
+            <span class="label-tech">TÉCNICA VERTICAL</span>
             <h1>RAPEL</h1>
-            <div class="linha-dourada-losango"></div>
+            <p>Domine a descida controlada em paredões e vãos livres utilizando sistemas de fricção e cordas de alta resistência.</p>
+
+            <div class="btn-vertical-group">
+                <button id="btnAbrirSobre" class="btn-tech">
+                    <i class="fa-solid fa-circle-info"></i> CONCEITO TÉCNICO
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-tech">
+                    <i class="fa-solid fa-gears"></i> HARDWARE & CORDAS
+                </button>
+                <button id="btnAbrirLocais" class="btn-tech">
+                    <i class="fa-solid fa-mountain-sun"></i> AMBIENTES
+                </button>
+            </div>
         </div>
-    </section>
+    </main>
 
-    <!-- BOTOES DE ACAO (Atualizados com 3 botoes) -->
-    <section class="acoes-container">
-        <button id="btnAbrirSobre" class="btn-adicionar">
-            <i class="fa-solid fa-circle-info"></i> VER SOBRE
-        </button>
-        <button id="btnAbrirEquipamentos" class="btn-adicionar">
-            <i class="fa-solid fa-water"></i> SEGURANÇA
-        </button>
-        <button id="btnAbrirLocais" class="btn-adicionar">
-            <i class="fa-solid fa-location-dot"></i> MANOBRAS
-        </button>
-    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 SENAI</p>
+            <div class="footer-links">
+            </div>
+        </div>
+    </footer>
 
-    <!-- MODAL 1: SOBRE O SURFE (Original) -->
-    <div class="modal" id="modalSurfe">
-        <div class="modal-content">
-            <button id="fecharModalSurfe" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">IMAGEM DO SURFE</label>
-                    <div class="preview-box">
-                        <img src="/img/imagem-rapel-foto.jpg" alt="Preview do Surfe">
-                    </div>
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="/WhatsApp-Image-2026-02-25-at-10.49.02.jpeg" alt="Rapel Negativo">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>INFORMAÇÕES:</strong> O rapel é muito mais do que um esporte de aventura: é uma técnica essencial de engenharia de cordas utilizada mundialmente para exploração, resgates e trabalhos industriais.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>DATA DA CRIAÇÃO:</strong> Em 1879, o guia de alta montanha francês Jean Charlet-Straton estava obcecado em conquistar o pico de Petit Dru, uma agulha de granito extremamente vertical e perigosa na região de Chamonix, nos Alpes Franceses</p>
-                    </div>
+                <div class="text-side">
+                    <h3>O SISTEMA DE DESCIDA</h3>
+                    <p>O Rapel é uma técnica de descida vertical através de cordas, utilizando dispositivos mecânicos de fricção (freios) que permitem ao praticante controlar a velocidade de descida de forma segura.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 2: EQUIPAMENTOS (Novo) -->
-    <div class="modal" id="modalEquipamentos">
-        <div class="modal-content">
-            <button id="fecharModalEquipamentos" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">EQUIPAMENTOS ESSENCIAIS</label>
-                    <div class="preview-box">
-                        <img src="/img/images-rapel.jpg" alt="Equipamentos de Surfe">
-                    </div>
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="/pexels-photo-263356.avif" alt="Equipamentos Rapel">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>Freio Oito ou Tubo (ATC):</strong> Dispositivos metálicos onde a corda é passada para gerar o atrito mecânico que desacelera o corpo.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong> Cordas Semi-Estáticas: </strong> Diferente das cordas elásticas de escalada, as de rapel possuem pouca elasticidade (geralmente entre 2% e 4%) para evitar o efeito rebote durante a descida. O diâmetro padrão varia entre 10mm e 11mm.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>Protetores de Corda:</strong> Capas de lona ou calhas plásticas colocadas nos pontos onde a corda toca em quinas vivas de pedras ou concreto, evitando que o atrito constante corte ou desgaste a alma protetora da corda</p>
-                    </div>
+                <div class="text-side">
+                    <h3>HARDWARE ESSENCIAL</h3>
+                    <p><strong>FREIO OITO/ATC:</strong> Dispositivos que criam atrito para controlar a descida.</p>
+                    <p><strong>CORDAS ESTÁTICAS:</strong> Cordas de baixa elasticidade específicas para suportar carga constante.</p>
+                    <p><strong>MOSQUETÕES:</strong> De aço ou alumínio, com travas de segurança para conexões críticas.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 3: LOCAIS FAMOSOS (Novo) -->
-    <div class="modal" id="modalLocais">
-        <div class="modal-content">
-            <button id="fecharModalLocais" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">MANOBRAS MAIS FAMOSAS</label>
-                    <div class="preview-box">
-                        <img src="/img/manobra-rapel.jpg" alt="Picos de Surfe Famosos">
-                    </div>
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="/72.jpg" alt="Canyon Rapel">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p> As manobras em rapel envolvem diferentes posições corporais e técnicas de progressão ou segurança durante a descida em cordas.<strong>
-                            <p></p>
-                            Ancoragem: Fixar o sistema de cordas em pontos firmes, seguros e redundantes na estrutura ou rocha.Conexão: Checar se a cadeirinha, o freio e os mosquetões estão conectados corretamente.
-                            <div></div>
-                            <div></div>
-                            Posicionamento: Projetar o corpo para trás, mantendo as pernas abertas na largura dos ombros e perpendiculares à parede.
-                            <div></div>
-                            <div></div>
-                            Controle: Usar a mão de base (geralmente a direita) posicionada atrás da linha da cintura para regular a passagem da corda e frear, enquanto a outra mão equilibra ou auxilia acima do sistema.
+                <div class="text-side">
+                    <h3>ESTILOS DE RAPEL</h3>
+                    <p><strong>NEGATIVO:</strong> Descida em vãos livres, sem contato dos pés com a parede.</p>
+                    <p><strong>POSITIVO:</strong> Descida com apoio dos pés na rocha ou estrutura.</p>
+                    <p><strong>CASCADING:</strong> Praticado em cachoeiras, lidando com a força e o volume da água.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <script src="/script/surfe.js"></script>
+    <script src="/script/rapel.js"></script>
 </body>
 
-</html> 
+</html>
