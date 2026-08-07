@@ -1,98 +1,128 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sobre a Escalada</title>
-  
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="../styles/escalada.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ESCALADA</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800;900&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="../styles/escalada.css">
 </head>
+
 <body>
 
-  <header class="navbar">
-    <nav>SOBRE A ESCALADA</nav>
-  </header>
+    <header>
+        <div class="badge-header"><i class="fa-solid fa-compass"></i> ESPORTES RADICAIS</div>
+    </header>
 
-  <section class="hero">
-    <div class="hero-content">
-      <h1>ESCALADA</h1>
-      <p>Explore o mundo vertical e supere seus limites.</p>
-    </div>
-  </section>
+    <main class="hero-container">
+        <div class="hero-card">
+            <span class="tag-categoria"></span>
+            <h1>ESCALADA</h1>
+            <p>Conquiste paredões de rocha, supere a gravidade e explore os picos mais impressionantes com técnica e resistência.</p>
 
-  <main class="container">
-    <div class="bento-grid">
-
-      <div class="card card-large" onclick="openModal('modal-1')">
-        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1564769625905-50e93615e769?auto=format&fit=crop&w=800&q=80');"></div>
-        <div class="card-info">
-          <span class="card-tag">Descubra</span>
-          <h3>Principais Modalidades</h3>
+            <div class="painel-botoes">
+                <button id="btnAbrirSobre" class="btn-outdoor">
+                    <i class="fa-solid fa-mountain"></i> A MODALIDADE
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-outdoor">
+                    <i class="fa-solid fa-carabiner"></i> EQUIPAMENTOS & PROTEÇÃO
+                </button>
+                <button id="btnAbrirLocais" class="btn-outdoor">
+                    <i class="fa-solid fa-route"></i> MODOS & VIAS
+                </button>
+            </div>
         </div>
-      </div>
+    </main>
 
-      <div class="card card-wide" onclick="openModal('modal-2')">
-        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1522163182402-834f871fd851?auto=format&fit=crop&w=800&q=80');"></div>
-        <div class="card-info">
-          <span class="card-tag">Segurança</span>
-          <h3>Equipamentos Essenciais</h3>
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>O ESPORTE E A HISTÓRIA</h2>
+                <div class="divisor-rocha"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="https://images.unsplash.com/photo-1522163182402-834f871fd851?q=80&w=800" alt="Escalador na Rocha">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>CONCEITO</label>
+                        <p>A escalada é uma atividade que exige força, equilíbrio e capacidade mental para subir formações rochosas ou paredes artificiais utilizando agarras e técnicas corporais específicas.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>EVOLUÇÃO</label>
+                        <p>Nascida como uma extensão do alpinismo nas montanhas alpinas, transformou-se em modalidade esportiva autônoma e hoje faz parte dos Jogos Olímpicos.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
+    </div>
 
-      <div class="card card-slim" onclick="openModal('modal-3')">
-        <div class="card-bg" style="background-image: url('https://images.unsplash.com/photo-1516592673884-4a382d468861?auto=format&fit=crop&w=800&q=80');"></div>
-        <div class="card-info">
-          <span class="card-tag">Evolução</span>
-          <h3>Origem e História</h3>
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>EQUIPAMENTOS ESSENCIAIS</h2>
+                <div class="divisor-rocha"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/DSC_4291.jpg" alt="Equipamentos de Escalada">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>SAPATILHA E MAGNÉSIO</label>
+                        <p>Calçados com borracha especial de alta aderência para pequenas agarras e magnésio em pó nas mãos para secar o suor e evitar deslizamentos.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>CORDAS, CADEIRINHA E MOSQUETÕES</label>
+                        <p>A cadeirinha (baudrier) conecta o escalador à corda dinâmica. Mosquetões de trava e freios (como o GriGri) garantem a segurança em caso de queda.</p>
+                    </div>
+                </div>
+            </div>
         </div>
-      </div>
-
     </div>
-  </main>
 
-  <div class="modal-overlay modal-side-left" id="modal-1">
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeModal('modal-1')">&times;</button>
-      <span class="modal-badge">01 . Modalidades</span>
-      <h2>Como Praticar</h2>
-      <p>A escalada divide-se em vertentes únicas:</p>
-      <ul class="modal-list">
-        <li><strong>Bouldering:</strong> Escalada em blocos baixos sem corda, usando colchões de proteção.</li>
-        <li><strong>Escalada Esportiva:</strong> Focada em vias pré-fixadas com grampos na rocha.</li>
-        <li><strong>Escalada Tradicional:</strong> Montanha pura, onde o escalador insere suas próprias proteções móveis.</li>
-      </ul>
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-box">
+            <button class="btn-fechar"><i class="fa-solid fa-xmark"></i></button>
+
+            <div class="modal-header">
+                <h2>ESTILOS DE ESCALADA</h2>
+                <div class="divisor-rocha"></div>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-container">
+                    <img src="/foto-impressionante-de-um-jovem-escalando-um-penhasco-em-um-dia-frio-e-nublado_181624-18833.avif" alt="Estilo Bouldering">
+                </div>
+                <div class="info-container">
+                    <div class="info-block">
+                        <label>BOULDERING</label>
+                        <p>Escalada em blocos de rocha baixos sem o uso de cordas, focada na força explícita e movimentos complexos, utilizando colchões (crash pads) no chão.</p>
+                    </div>
+                    <div class="info-block">
+                        <label>ESPORTIVA & TRADICIONAL</label>
+                        <p>Na Esportiva, as proteções são fixadas previamente na rocha (chapeletas). Na Tradicional, o próprio escalador posiciona proteções móveis nas fendas durante a subida.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
     </div>
-  </div>
 
-  <div class="modal-overlay modal-zoom-tech" id="modal-2">
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeModal('modal-2')">&times;</button>
-      <h2>EQUIPAMENTOS DE SEGURANÇA</h2>
-      <p>Itens indispensáveis para garantir uma subida segura e eficiente:</p>
-      <div class="tech-grid">
-        <div class="tech-item">Sapatilhas Aderentes</div>
-        <div class="tech-item">Cadeirinha (Harmês)</div>
-        <div class="tech-item">Capacete de Proteção</div>
-        <div class="tech-item">Cordas Dinâmicas</div>
-        <div class="tech-item">Saco de Magnésio</div>
-        <div class="tech-item">Freio / Freio Blocante</div>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal-overlay modal-top-drop" id="modal-3">
-    <div class="modal-content">
-      <button class="modal-close" onclick="closeModal('modal-3')">&times;</button>
-      <h2>A História do Esporte</h2>
-      <p>A escalada moderna surgiu no século XIX como uma extensão do alpinismo nos Alpes Europeus. O objetivo inicial era atingir os cumes mais inatingíveis.</p>
-      <p>Ao longo das décadas, o esporte se aperfeiçoou com novas tecnologias e técnicas, tornando-se uma modalidade olímpica oficial na edição de Tóquio 2020.</p>
-    </div>
-  </div>
-
-  <script src="../script/escalada.js"></script>
+    <script src="../script/escalada.js"></script>
 </body>
+
 </html>

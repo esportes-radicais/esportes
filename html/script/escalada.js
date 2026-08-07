@@ -1,31 +1,37 @@
+document.addEventListener('DOMContentLoaded', () => {
+    
+    const btnSobre = document.getElementById('btnAbrirSobre');
+    const btnEquipamentos = document.getElementById('btnAbrirEquipamentos');
+    const btnLocais = document.getElementById('btnAbrirLocais');
 
-function openModal(id) {
-  const modal = document.getElementById(id);
-  if (modal) {
-    modal.classList.add('active');
-  }
-}
+   
+    const modalSurfe = document.getElementById('modalSurfe');
+    const modalEquipamentos = document.getElementById('modalEquipamentos');
+    const modalLocais = document.getElementById('modalLocais');
 
-function closeModal(id) {
-  const modal = document.getElementById(id);
-  if (modal) {
-    modal.classList.remove('active');
-  }
-}
+    const listaModais = [modalSurfe, modalEquipamentos, modalLocais];
 
-
-window.addEventListener('click', function(event) {
-  if (event.target.classList.contains('modal-overlay')) {
-    event.target.classList.remove('active');
-  }
-});
-
-
-window.addEventListener('keydown', function(event) {
-  if (event.key === 'Escape') {
-    const activeModal = document.querySelector('.modal-overlay.active');
-    if (activeModal) {
-      activeModal.classList.remove('active');
+    function abrirModal(modal) {
+        if (modal) modal.classList.add('ativo');
     }
-  }
+
+    function fecharModais() {
+        listaModais.forEach(m => {
+            if (m) m.classList.remove('ativo');
+        });
+    }
+
+    if (btnSobre) btnSobre.addEventListener('click', () => abrirModal(modalSurfe));
+    if (btnEquipamentos) btnEquipamentos.addEventListener('click', () => abrirModal(modalEquipamentos));
+    if (btnLocais) btnLocais.addEventListener('click', () => abrirModal(modalLocais));
+
+    document.querySelectorAll('.btn-fechar').forEach(btn => {
+        btn.addEventListener('click', fecharModais);
+    });
+
+    window.addEventListener('click', (event) => {
+        listaModais.forEach(m => {
+            if (event.target === m) fecharModais();
+        });
+    });
 });
