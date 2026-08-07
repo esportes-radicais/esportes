@@ -4,95 +4,103 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title> Paraquedismo </title>
+    <title>PARAQUEDISMO</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&family=Raleway:wght@700;900&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="../styles/paraquedismo.css">
 </head>
 
 <body>
 
-<header>
-    <div class="logo">
-        <a href="index.html">SOBRE O PARAQUEDISMO</a>
-    </div>
-</header>
-
-<section class="banner">
-    <div class="banner-conteudo">
-        <h1>PARAQUEDISMO</h1>
-    </div>
-</section>
-
-<!-- NOVA SEÇÃO: AÇÕES DA PÁGINA (BOTÃO ADICIONAR OBRA) -->
-<div class="acoes-container">
-
-    <button class="btn-adicionar">
-        <img src="../photo-1603098091396-98fc15ec5ce3.avif" alt="">
-        <span>Manobra mais famosa</span>
-    </button>
-
-    <button class="btn-adicionar">
-        <img src="../photo-1603098091396-98fc15ec5ce3.avif" alt="">
-        <span>Equipamentos de segurança</span>
-    </button>
-
-    <button class="btn-adicionar">
-        <img src="../Esportes.jpg" alt="">
-        <span>Onde foi inventado</span>
-    </button>
-
-</div>
-
-<!-- MODAL DE CADASTRO / EDIÇÃO -->
-<div class="modal" id="modalObra">
-    <div class="modal-content">
-        
-        <button id="fecharModal" class="btn-fechar">
-            <i class="fa-solid fa-xmark"></i>
-        </button>
-
-        <h2 id="tituloModal">Equipamentos</h2>
-
-        <form id="formObra" class="modal-grid">
-            
-           <div class="coluna-imagem">
-    <label class="label-titulo">Imagem dos equipamentos</label>
-
-    <div class="conteudo-lado">
-        <div class="preview-box">
-            <img id="imagemPreview"
-                 src="../profissionais-salto-de-paraquedas.webp"
-                 alt="Preview do esporte">
+    <header>
+        <div class="logo">
+            <a href="#"><i class="fa-solid fa-parachute-box"></i> ESPORTES<span>RADICAIS</span></a>
         </div>
+    
+    </header>
 
-        <div class="campo-grupo">
-            <p>
-                A queda livre em si e as formações em formação livre
-                (chamadas de freefly ou o clássico "tracking" e o
-                "belly-to-earth", onde grupos se unificam no ar) são as
-                figuras mais icônicas. No entanto, o conceito mais famoso
-                de exibição coletiva é o trabalho relativo (formações de
-                bandos ou "de ventre"), onde os atletas se juntam e
-                cativam o público.
-            </p>
+    <main class="hero">
+        <div class="hero-content">
+            <span class="label">ADRENALINA NAS NUVENS</span>
+            <h1>PARAQUEDISMO</h1>
+            <p>Desafie a gravidade em queda livre a 200km/h e contemple o mundo de uma perspectiva única antes de abrir seu velame.</p>
+
+            <div class="btn-group">
+                <button id="btnAbrirSobre" class="btn-sky">
+                    <i class="fa-solid fa-wind"></i> O SALTO
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-sky">
+                    <i class="fa-solid fa-toolbox"></i> O EQUIPAMENTO
+                </button>
+                <button id="btnAbrirLocais" class="btn-sky">
+                    <i class="fa-solid fa-cloud-sun"></i> MANOBRAS
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal" id="modalSurfe">
+        <div class="modal-window">
+            <button class="fechar-x"><i class="fa-solid fa-times"></i></button>
+            <div class="modal-inner">
+                <div class="side-img">
+                    <img src="/cursos-de-paraquedismo-queda-livre-paraquedismo-em-boituva.jpg" alt="Salto Duplo">
+                </div>
+                <div class="side-text">
+                    <span class="category">CONCEITO</span>
+                    <h2>A EXPERIÊNCIA</h2>
+                    <p>O paraquedismo consiste em saltar de uma aeronave ou lugar fixo, utilizando um paraquedas para retardar a queda e permitir um pouso seguro. A jornada começa com a queda livre — o momento de maior adrenalina — seguida pela navegação tranquila sob o velame.</p>
+                    <div class="stat-row">
+                        <span><strong>VELOCIDADE:</strong> 200 KM/H</span>
+                        <span><strong>ALTITUDE:</strong> 12.000 PÉS</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
-</div>
 
+    <div class="modal" id="modalEquipamentos">
+        <div class="modal-window">
+            <button class="fechar-x"><i class="fa-solid fa-times"></i></button>
+            <div class="modal-inner">
+                <div class="side-img">
+                    <img src="/images.jpg" alt="Equipamento">
+                </div>
+                <div class="side-text">
+                    <span class="category">TECNOLOGIA</span>
+                    <h2>KIT DE VOO</h2>
+                    <p><strong>CONTAINER:</strong> A mochila que guarda o paraquedas principal e o de reserva.</p>
+                    <p><strong>A.A.D.:</strong> Dispositivo eletrônico de segurança que abre o paraquedas automaticamente se o piloto não o fizer.</p>
+                    <p><strong>ALTIMETRO:</strong> Essencial para saber a hora exata de comandar a abertura.</p>
+                </div>
+            </div>
+        </div>
     </div>
-</div>
 
+    <div class="modal" id="modalLocais">
+        <div class="modal-window">
+            <button class="fechar-x"><i class="fa-solid fa-times"></i></button>
+            <div class="modal-inner">
+                <div class="side-img">
+                    <img src="/173ca2245487a3e59394a830e8ba386b-33127-pattaya-ocean-view-tandem-skydive-in-pattaya--13-000-ft-jump-with-hotel-transfers-05.avif" alt="Voo em formação">
+                </div>
+                <div class="side-text">
+                    <span class="category">ESTILOS</span>
+                    <h2>MODALIDADES</h2>
+                    <p><strong>Trabalho Relativo (TR):</strong> Surfistas do ar formam figuras geométricas em conjunto durante a queda livre.</p>
+                    <p><strong>Freefly:</strong> O paraquedista voa em diversas posições (de cabeça para baixo, sentado), explorando todas as dimensões do vento.</p>
+                    <p><strong>WingSuit:</strong> O uso de macacões com asas que transformam a queda vertical em deslocamento horizontal.</p>
+                </div>
+            </div>
+        </div>
+    </div>
 
-<script src="../script/paraquedismo.js"></script>
+    <script src="../script/paraquedismo.js"></script>
 </body>
 
 </html>
