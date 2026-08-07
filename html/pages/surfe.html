@@ -4,137 +4,94 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SURFE PAGE</title>
+    <title>SURFE</title>
 
-    <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 
-    <!-- CSS -->
     <link rel="stylesheet" href="/styles/surfe.css">
 </head>
 
 <body>
 
-
     <header>
         <div class="logo">
-            <a href="index.html">ESPORTES RADICAIS</a>
+            <a href="#"><i class="fa-solid fa-water"></i> ESPORTES<span>RADICAIS</span></a>
         </div>
     </header>
 
-    <section class="banner">
-        <div class="banner-conteudo">
+    <main class="hero-container">
+        <div class="content-card">
             <h1>SURFE</h1>
-            <div class="linha-dourada-losango"></div>
+            <p>Deslize pelas paredes d'água, domine o ritmo das marés e sinta a energia pura do oceano em cada onda.</p>
+
+            <div class="btn-vertical-group">
+                <button id="btnAbrirSobre" class="btn-surf">
+                    <i class="fa-solid fa-water-ladder"></i> O ESTILO DE VIDA
+                </button>
+                <button id="btnAbrirEquipamentos" class="btn-surf">
+                    <i class="fa-solid fa-shield-cat"></i> PRANCHAS & ACCESSORIES
+                </button>
+                <button id="btnAbrirLocais" class="btn-surf">
+                    <i class="fa-solid fa-compass"></i> PEAKS & MANOBRAS
+                </button>
+            </div>
         </div>
-    </section>
+    </main>
 
-    <!-- BOTOES DE ACAO (Atualizados com 3 botoes) -->
-    <section class="acoes-container">
-        <button id="btnAbrirSobre" class="btn-adicionar">
-            <i class="fa-solid fa-circle-info"></i> VER SOBRE
-        </button>
-        <button id="btnAbrirEquipamentos" class="btn-adicionar">
-            <i class="fa-solid fa-water"></i> SEGURANÇA
-        </button>
-        <button id="btnAbrirLocais" class="btn-adicionar">
-            <i class="fa-solid fa-location-dot"></i> MANOBRAS
-        </button>
-    </section>
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 - SENAI</p>
+            <div class="footer-links">
+            </div>
+        </div>
+    </footer>
 
-    <!-- MODAL 1: SOBRE O SURFE (Original) -->
-    <div class="modal" id="modalSurfe">
-        <div class="modal-content">
-            <button id="fecharModalSurfe" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">IMAGEM DO SURFE</label>
-                    <div class="preview-box">
-                        <img src="/img/Vantagens-do-surf-para-o-corpo-Conteudo-blog-JHSF-Surfe-Os-beneficios-do-esporte-alem-do-que-os-olhos-podem-ver-edited-2-scaled.jpg" alt="Preview do Surfe">
-                    </div>
+    <div class="modal-overlay" id="modalSurfe">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="https://images.unsplash.com/photo-1502680390469-be75c86b636f?q=80&w=800" alt="Surfista na Onda">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>INFORMAÇÕES:</strong> O surfe é um esporte radical praticado no mar em que o atleta se equilibra em pé sobre uma prancha para deslizar e executar manobras nas ondas. Com raízes milenares na Polinésia e no Pacífico, o esporte cresceu no Havaí, tornou-se global e hoje integra o programa dos Jogos Olímpicos.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>DATA DA CRIAÇÃO:</strong> HÁ 2.000 A 3.000 ANOS</p>
-                    </div>
+                <div class="text-side">
+                    <h3>A ARTE DAS ONDAS</h3>
+                    <p>O surfe é a harmonização perfeita entre a força do mar e o equilíbrio do praticante. Originado na Polinésia, tornou-se mais que um esporte: é uma filosofia conectada à natureza e ao fluxo dos oceanos.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 2: EQUIPAMENTOS (Novo) -->
-    <div class="modal" id="modalEquipamentos">
-        <div class="modal-content">
-            <button id="fecharModalEquipamentos" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">EQUIPAMENTOS ESSENCIAIS</label>
-                    <div class="preview-box">
-                        <img src="/img/images.jpg" alt="Equipamentos de Surfe">
-                    </div>
+    <div class="modal-overlay" id="modalEquipamentos">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="https://images.unsplash.com/photo-1531722569936-825d3dd91b15?q=80&w=800" alt="Pranchas de Surfe">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>PRANCHA:</strong> Elemento principal. Varia entre Longboards (estabilidade) e Shortboards (manobras ágeis).</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>LEASH (Cordinha):</strong> Prende o tornozelo do surfista à prancha, garantindo segurança ao cair.</p>
-                    </div>
-
-                    <div class="campo-grupo">
-                        <p><strong>PARAFINA & ROUPA DE NEOPRENE:</strong> A parafina evita o deslizamento dos pés, enquanto o neoprene protege do frio e do atrito.</p>
-                    </div>
+                <div class="text-side">
+                    <h3>EQUIPAMENTO DE VOO</h3>
+                    <p><strong>PRANCHA:</strong> Bloco de bloco revestido em fibra e resina, variado em formatos como Shortboard, Longboard ou Fish.</p>
+                    <p><strong>LEASH & PARAFINA:</strong> O cordinho de segurança preso ao tornozelo e a parafina aplicada para dar aderência aos pés.</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- MODAL 3: LOCAIS FAMOSOS (Novo) -->
-    <div class="modal" id="modalLocais">
-        <div class="modal-content">
-            <button id="fecharModalLocais" class="btn-fechar">
-                <i class="fa-solid fa-xmark"></i>
-            </button>
-
-            <div class="linha-dourada-losango"></div>
-
-            <div class="modal-grid">
-                <div class="coluna-imagem">
-                    <label class="label-titulo">MANOBRAS MAIS FAMOSAS</label>
-                    <div class="preview-box">
-                        <img src="/img/imagessUrf.jpg" alt="Picos de Surfe Famosos">
-                    </div>
+    <div class="modal-overlay" id="modalLocais">
+        <div class="modal-box">
+            <button class="close-btn"><i class="fa-solid fa-xmark"></i></button>
+            <div class="modal-body">
+                <div class="img-side">
+                    <img src="/360_F_280587111_t6qMxZM7UKZ6BQxBb4K4TpRGgusC2B0l.jpg" alt="Onda Perfeita">
                 </div>
-
-                <div class="coluna-campos">
-                    <div class="campo-grupo">
-                        <p><strong>Tubo: O atleta entra na "cozinha" da onda, ficando encoberto pela cortina d'água antes de sair na orla da espuma. É considerado o ápice da perfeição e do estilo no surfe.
-                            <p></p>
-                            Aéreo: O surfista usa a força da crista para lançar a prancha inteira para o alto, voando acima do nível do mar e aterrissando de volta na parede da onda.
+                <div class="text-side">
+                    <h3>TÉCNICAS & MANOBRAS</h3>
+                    <p><strong>TUBO:</strong> O auge do surfe, onde o atleta navega por dentro do canudo formado pela onda.</p>
+                    <p><strong>AÉREO:</strong> O surfista usa a crista da onda como rampa para decolar no ar e pousar de volta no mar.</p>
                 </div>
             </div>
         </div>
